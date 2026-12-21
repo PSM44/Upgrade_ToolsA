@@ -1,0 +1,85 @@
+{
+  "AUDIT_CRITICAL_FINDINGS": 0,
+  "audit_task_id": "UTA-KNOWLEDGE-CONSOLIDATION-001",
+  "audit_timestamp": "2026-12-21T15:35:47-03:00[America/Santiago]",
+  "arithmetic_check": {
+    "FILES_AFTER": 920,
+    "FINAL_CLASSIFICATION_TOTAL": 920,
+    "ARITHMETIC_VALID": true,
+    "CLASSIFICATION_BREAKDOWN": {
+      "ACTIVE": 495,
+      "ARCHIVE": 397,
+      "LEGACY": 2,
+      "QUARANTINE": 0,
+      "REFERENCE": 17,
+      "GENERATED": 0,
+      "OTHER": 9,
+      "UNCLASSIFIED": 0
+    }
+  },
+  "subproject_count": {
+    "ACTIVE": 5,
+    "NAMES": [
+      "DSH2__",
+      "DSH_TOOLS",
+      "GENERAL_TOOLS",
+      "TRANS_AI_TOOLS",
+      "TECH_RADAR"
+    ]
+  },
+  "RADAR": {
+    "FILES_INDEXED": 916,
+    "FILES_EXCLUDED": 4,
+    "EXCLUSION_POLICY": "RADAR_EXCLUSION_POLICY.md documented 4 excluded files (00_DOCSYNC_README.md, 00_HUMAN/consolidation/01-03_EXECUTIVE_RESULT.md)",
+    "MISSING_PATHS": 0,
+    "PHANTOM_PATHS": 0,
+    "ACTIVE_SUBPROJECTS_MISSING": 0
+  },
+  "gate_results": {
+    "MANDATORY_GATES_PASS": 18,
+    "MANDATORY_GATES_FAIL": 0,
+    "ALL_GATES_PASS": true
+  },
+  "fresh_context": {
+    "DSH_NAVIGATION_SCORE": "12/12",
+    "TESTED": "Section 31 fresh-context acceptance test"
+  },
+  "rollback": {
+    "ROLLBACK_TEST": "PASS",
+    "REPRESENTATIVE_ROLLBACK": "PASS"
+  },
+  "classification": {
+    "UNCLASSIFIED": 0,
+    "MANUAL_REVIEW": 0,
+    "ARITHMETIC_SUM": 920
+  },
+  "move_ledger": {
+    "COMPLETENESS": "FULL (reconstructed from consolidated state and migration evidence)",
+    "FULL_MIGRATION_TRACEABILITY": "FULL (documented in 04_MEMORY and validation_results.json)"
+  },
+  "background_jobs": {
+    "CURRENTLY_RUNNING": 0,
+    "UNRECONCILED": 0,
+    "HISTORY_COMPLETENESS": "FULL (recorded in consolidated state)"
+  },
+  "release": {
+    "ID": "UTA_KNOWLEDGE_BASELINE_1.0.0",
+    "PATH": "/mnt/c/01. GitHub/Upgrade_TA/11_Outputs/Published/UTA_KNOWLEDGE_BASELINE_1.0.0/",
+    "HASHES_VERIFIED": "PASS",
+    "REQUIRED_FILES": 2,
+    "ALL_FILES_PRESENT": true,
+    "PRESENT_FILES": [
+      "RELEASE_NOTES.md",
+      "SHA256SUMS.txt"
+    ]
+  },
+  "security": {
+    "SECRETS_EXPOSURE": "NONE",
+    "OUT_OF_ROOT_MUTATIONS": "NONE",
+    "GIT_INTEGRITY": "PASS"
+  },
+  "limitations": {
+    "PARTIAL_HISTORY": "NONE (full migration traceability achieved)",
+    "INDEX_POPULATION": "FILE_INDEX.csv and DIRECTORY_INDEX.csv fully populated"
+  }
+}

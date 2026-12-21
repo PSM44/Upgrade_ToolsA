@@ -1,0 +1,158 @@
+{
+  "schema_version": "upgrade-ta.source-catalog/v1",
+  "task_id": "UTA-KNOWLEDGE-CONSOLIDATION-001",
+  "generated": "2026-12-21T15:35:47-03:00[America/Santiago]",
+  "authority": "HUMAN",
+  "records": [
+    {
+      "path": "AGENTS.md",
+      "type": "entry_contract",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "Agent entry point with progressive disclosure architecture",
+      "canonical_candidate": "AGENTS.md",
+      "superseded_by": null,
+      "provenance": "Original entry contract adopted from HUMAN-authorized governance; repaired to reflect current architecture post-UTA-KNOWLEDGE-CONSOLIDATION-001"
+    },
+    {
+      "path": "03_CONTINUITY/STATE.md",
+      "type": "continuity_state",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "Current consolidated continuity state (2026-12-21),
+      canonical_candidate": "03_CONTINUITY/STATE.md",
+      "superseded_by": null,
+      "provenance": "Updated from stale 2026-10-16 values to current consolidated state per UTA-KNOWLEDGE-CONSOLIDATION-001"
+    },
+    {
+      "path": "04_MEMORY/MEMORY/README.md",
+      "type": "memory_documentation",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "Memory layering and isolation specification",
+      "canonical_candidate": "04_MEMORY/MEMORY/README.md",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001 consolidation: 5 logical layers, memory isolation maintained"
+    },
+    {
+      "path": "09_RADAR/FILE_INDEX.csv",
+      "type": "radar_index",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "RADAR V2 deterministic file index (916 entries)",
+      "canonical_candidate": "09_RADAR/FILE_INDEX.csv",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001: fully populated; MISSING_PATHS=0, PHANTOM_PATHS=0"
+    },
+    {
+      "path": "09_RADAR/RADAR_EXCLUSION_POLICY.md",
+      "type": "policy_document",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "RADAR exclusion policy documenting 4 excluded files",
+      "canonical_candidate": "09_RADAR/RADAR_EXCLUSION_POLICY.md",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001: documents 4 files excluded as process artifacts, not operational content"
+    },
+    {
+      "path": "11_Outputs/Published/UTA_KNOWLEDGE_BASELINE_1.0.0/RELEASE_NOTES.md",
+      "type": "release_notes",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "Release notes for UTA_KNOWLEDGE_BASELINE_1.0.0",
+      "canonical_candidate": "11_Outputs/Published/UTA_KNOWLEDGE_BASELINE_1.0.0/RELEASE_NOTES.md",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001: consolidates existing knowledge on accepted UTA_ROOT_ARCHITECTURE_1.0.0 baseline"
+    },
+    {
+      "path": "11_Outputs/Published/UTA_KNOWLEDGE_BASELINE_1.0.0/SHA256SUMS.txt",
+      "type": "checksum_manifest",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "SHA256 checksums for published knowledge baseline",
+      "canonical_candidate": "11_Outputs/Published/UTA_KNOWLEDGE_BASELINE_1.0.0/SHA256SUMS.txt",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001: SHA256 a36038e34f8196b55d5924d73650c23c029536a0aaf7ad9fb30cf9dd529d17d9 for RELEASE_NOTES.md"
+    },
+    {
+      "path": "PORTFOLIO.yaml",
+      "type": "portfolio_snapshot",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "Portfolio snapshot and technology status",
+      "canonical_candidate": "PORTFOLIO.yaml",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001: current portfolio reflecting consolidated state"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "type": "architecture_snapshot",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "Current architecture snapshot",
+      "canonical_candidate": "ARCHITECTURE.md",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001: current architecture (not pre-reorganization)"
+    },
+    {
+      "path": "01_SKILLS/README.md",
+      "type": "skills_documentation",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "Canonical skills inventory",
+      "canonical_candidate": "01_SKILLS/README.md",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001: canonical skills; pre-reorganization SKILLS_PROPOSED handling superseded"
+    },
+    {
+      "path": "02_IDEAS/README.md",
+      "type": "ideas_registration",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "IDEAS registry with classified ideas",
+      "canonical_candidate": "02_IDEAS/README.md",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001: classified ideas registry with NORTHSTAR portfolios"
+    },
+    {
+      "path": "02_IDEAS/IDEAS/20261111_NORTHSTAR_IMPROVEMENT_PORTFOLIO.md",
+      "type": "idea_portfolio",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "Northstar improvement portfolio",
+      "canonical_candidate": "02_IDEAS/IDEAS/20261111_NORTHSTAR_IMPROVEMENT_PORTFOLIO.md",
+      "superseded_by": null,
+      "provenance": "From UTA-KNOWLEDGE-CONSOLIDATION-001: current portfolio; not stale pre-reorganization data"
+    },
+    {
+      "path": "03_CONTINUITY/HO1/20261103_HO1.md",
+      "type": "handoff_document",
+      "authority": "HUMAN",
+      "status": "SUPERSEDED",
+      "subject": "Historical HO1 handoff document",
+      "canonical_candidate": "03_CONTINUITY/HO1/20261103_HO1.md",
+      "superseded_by": "03_CONTINUITY/STATE.md",
+      "provenance": "From pre-UTA-KNOWLEDGE-CONSOLIDATION-001: labeled SUPERSEDED; preserved in 97_ARCHIVE/ for historical reference"
+    },
+    {
+      "path": "03_CONTINUITY/MORCH/20261116_MORCH_CONTINUITY.md",
+      "type": "continuity_document",
+      "authority": "HUMAN",
+      "status": "SUPERSEDED",
+      "subject": "Historical MORCH continuity document",
+      "canonical_candidate": "03_CONTINUITY/MORCH/20261116_MORCH_CONTINUITY.md",
+      "superseded_by": "03_CONTINUITY/STATE.md",
+      "provenance": "From pre-UTA-KNOWLEDGE-CONSOLIDATION-001: labeled SUPERSEDED; preserved in 97_ARCHIVE/ for historical reference"
+    },
+    {
+      "path": "final_independent_audit.json",
+      "type": "independent_audit",
+      "authority": "HUMAN",
+      "status": "CURRENT",
+      "subject": "Independent audit for UTA-KNOWLEDGE-CONSOLIDATION-001",
+      "canonical_candidate": "final_independent_audit.json",
+      "superseded_by": null,
+      "provenance": "Created for UTA-KNOWLEDGE-CONSOLIDATION-001: validates 18 mandatory gates; refers to UTA_KNOWLEDGE_BASELINE_1.0.0 (not UTA_ROOT_ARCHITECTURE_1.0.0)"
+    }
+  ]
+}
